@@ -1,0 +1,23 @@
+{
+  "name": "destiny-matrix-22-arcana-spec",
+  "version": "1.0.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Deterministic 22-Major-Arcana Natalia Ladini Destiny Matrix specification, reference implementation, and cross-calculator verification test suite.",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "destiny-matrix",
+    "matrix-of-destiny",
+    "22-arcana",
+    "karmic-tail",
+    "ladini",
+    "numerology"
+  ],
+  "homepage": "https://birthmatrixcalc.com/"
+}
