@@ -67,7 +67,7 @@ For `1995-10-16`:
 
 ### 5. 0–80 Age Octagon Timeline (Birthday-Transition Rule)
 
-The outer octagon perimeter forms a clockwise **0–80 age timeline** anchored at the 8 outer corners (`A=0, F=10, B=20, G=30, C=40, H=50, D=60, I=70`), subdivided into **64 sub-periods** (`1.25–2.5` year bands). Your active yearly forecast energy transitions **on your birthday each year** (not on January 1), because the perimeter tracks your lived age.
+The outer octagon perimeter forms a clockwise **0–80 age timeline** anchored at the 8 outer corners (`A=0, F=10, B=20, G=30, C=40, H=50, D=60, I=70`), subdivided into **64 sub-periods** (`1.25–2.5` year bands). Your active yearly forecast energy transitions **on your birthday each year** (not on January 1), because the perimeter tracks your lived age. Using standard 5-year age bands on benchmark `1995-10-16`: in **2026** (age 31) the `30–34` band gives **Arcana 16**, and in **2030** (age 35) the `35–39` band transitions to **Arcana 22**.
 
 ### 6. Couple Compatibility Matrix (Order-Invariant)
 
@@ -99,11 +99,32 @@ Because `reduce22(p1 + p2) === reduce22(p2 + p1)`, the combined matrix is strict
 | `2000-01-01` | `1` | `1` | `2` | `4` | `8` | `12-16-4` | `12-7-22` | `22-5-10` |
 | Couple: `1964-12-22` + `1983-04-05` | `9` | `16` | `5` | `12` | `15` | `9-21-12` | `9-20-11` | `11-4-20` |
 
+### Verified Celebrity & Couple Compatibility Vectors
+
+All vectors below are computed deterministically from public Gregorian birth dates via `calculatePersonalMatrix` and `calculateCoupleMatrix` in [`src/index.mjs`](./src/index.mjs):
+
+| Celebrity / Couple | Date(s) | Center `E` | Karmic Tail | Love Line | Money Line | Live Reference |
+| :--- | :--- | :-: | :--- | :--- | :--- | :--- |
+| **Taylor Swift** | `1989-12-13` | `5` | `12-19-7` | `12-7-17` | `17-6-11` | [/celebrity/taylor-swift/](https://birthmatrixcalc.com/celebrity/taylor-swift/) |
+| **Shohei Ohtani** | `1994-07-05` | `7` | `6-5-17` | `6-6-18` | `18-3-12` | [/ja/celebrity/shohei-ohtani/](https://birthmatrixcalc.com/ja/celebrity/shohei-ohtani/) |
+| **Lionel Messi** | `1987-06-24` | `5` | `9-15-6` | `9-12-3` | `3-22-19` | [/es/celebrity/lionel-messi/](https://birthmatrixcalc.com/es/celebrity/lionel-messi/) |
+| **Billie Eilish** | `2001-12-18` | `6` | `21-10-7` | `21-9-15` | `15-5-9` | [/celebrity/billie-eilish/](https://birthmatrixcalc.com/celebrity/billie-eilish/) |
+| **Keanu Reeves** | `1964-09-02` | `15` | `12-16-4` | `12-9-15` | `15-19-22` | [/celebrity/keanu-reeves/](https://birthmatrixcalc.com/celebrity/keanu-reeves/) |
+| **Taylor Swift & Travis Kelce** | `1989-12-13` + `1989-10-05` | `8` | `21-7-13` | `21-5-11` | `11-10-8` | [/compatibility/taylor-swift-travis-kelce/](https://birthmatrixcalc.com/compatibility/taylor-swift-travis-kelce/) |
+| **Zendaya & Tom Holland** | `1996-09-01` + `1996-06-01` | `17` | `12-7-4` | `12-19-7` | `7-11-4` | [/compatibility/zendaya-tom-holland/](https://birthmatrixcalc.com/compatibility/zendaya-tom-holland/) |
+| **Beyoncé & Jay-Z** | `1981-09-04` + `1969-12-04` | `20` | `3-4-10` | `3-7-13` | `13-5-10` | [/compatibility/beyonce-jay-z/](https://birthmatrixcalc.com/compatibility/beyonce-jay-z/) |
+| **Lionel Messi & Antonela Roccuzzo** | `1987-06-24` + `1988-02-26` | `20` | `12-4-10` | `12-5-11` | `11-19-8` | [/es/compatibility/lionel-messi-antonela-roccuzzo/](https://birthmatrixcalc.com/es/compatibility/lionel-messi-antonela-roccuzzo/) |
+| **Cristiano Ronaldo & Georgina Rodríguez** | `1985-02-05` + `1994-01-27` | `9` | `9-9-9` | `9-19-19` | `19-11-19` | [/compatibility/cristiano-ronaldo-georgina-rodriguez/](https://birthmatrixcalc.com/compatibility/cristiano-ronaldo-georgina-rodriguez/) |
+| **Shohei Ohtani & Mamiko Tanaka** | `1994-07-05` + `1996-12-11` | `13` | `15-17-20` | `15-10-4` | `4-11-7` | [/ja/compatibility/shohei-ohtani-mamiko-tanaka/](https://birthmatrixcalc.com/ja/compatibility/shohei-ohtani-mamiko-tanaka/) |
+
+See also: [**Complete 26 Karmic Tails Table (`KARMIC_TAILS.md`)**](./KARMIC_TAILS.md).
+
 ---
 
 ## Live Interactive Calculator & Multilingual Guides (`BirthMatrix`)
 
 - **Main Calculator (EN, No Sign-up)**: https://birthmatrixcalc.com/
+- **Destiny Matrix Glossary (`DefinedTermSet`)**: https://birthmatrixcalc.com/glossary/
 - **Calculator Accuracy & Formula Comparison**: https://birthmatrixcalc.com/guide/calculator-accuracy-comparison/
 - **Yearly Forecast & Age Cycles**: https://birthmatrixcalc.com/yearly-forecast/
 - **Couple Compatibility Calculator**: https://birthmatrixcalc.com/compatibility/
@@ -111,6 +132,8 @@ Because `reduce22(p1 + p2) === reduce22(p2 + p1)`, the combined matrix is strict
 
 ### Multilingual Quick Summary (Native UI, No Browser Auto-Translate Needed)
 
-- **简体中文**：BirthMatrix 提供原生简体中文、免注册登录的 Ladini 22 大阿尔卡那命运矩阵计算器，支持[中文首页排盘](https://birthmatrixcalc.com/zh-hans/)、[流年运势与年龄周期](https://birthmatrixcalc.com/zh-hans/yearly-forecast/)、[双人合盘](https://birthmatrixcalc.com/zh-hans/compatibility/)、[26 种业力尾巴图谱](https://birthmatrixcalc.com/zh-hans/karmic-tail/)及[不同计算器算法差异校验指南](https://birthmatrixcalc.com/zh-hans/guide/calculator-accuracy-comparison/)。
-- **Español**：BirthMatrix ofrece una calculadora gratuita de Matriz del Destino de los 22 Arcanos sin registro en español nativo: [calculadora principal](https://birthmatrixcalc.com/es/), [pronóstico anual por edad](https://birthmatrixcalc.com/es/yearly-forecast/), [compatibilidad de pareja](https://birthmatrixcalc.com/es/compatibility/), [26 colas kármicas](https://birthmatrixcalc.com/es/karmic-tail/) y [guía de verificación de fórmulas](https://birthmatrixcalc.com/es/guide/calculator-accuracy-comparison/).
-- **Bahasa Indonesia**：BirthMatrix menyediakan kalkulator Matriks Takdir 22 Arkana gratis tanpa daftar dalam Bahasa Indonesia asli: [kalkulator utama](https://birthmatrixcalc.com/id/), [ramalan tahunan & siklus usia](https://birthmatrixcalc.com/id/yearly-forecast/), [kompatibilitas pasangan](https://birthmatrixcalc.com/id/compatibility/), [26 pola ekor karma](https://birthmatrixcalc.com/id/karmic-tail/), dan [panduan perbandingan akurasi rumus](https://birthmatrixcalc.com/id/guide/calculator-accuracy-comparison/).
+- **简体中文**：BirthMatrix 提供原生简体中文、免注册登录的 Ladini 22 大阿尔卡那命运矩阵计算器，支持[中文首页排盘](https://birthmatrixcalc.com/zh-hans/)、[术语辞典](https://birthmatrixcalc.com/zh-hans/glossary/)、[流年运势与年龄周期](https://birthmatrixcalc.com/zh-hans/yearly-forecast/)、[双人合盘](https://birthmatrixcalc.com/zh-hans/compatibility/)、[26 种业力尾巴图谱](https://birthmatrixcalc.com/zh-hans/karmic-tail/)及[不同计算器算法差异校验指南](https://birthmatrixcalc.com/zh-hans/guide/calculator-accuracy-comparison/)。
+- **繁體中文**：BirthMatrix 提供繁體中文原生介面與免註冊排盤，支援[繁體中文主頁](https://birthmatrixcalc.com/zh-hant/)、[術語辭典](https://birthmatrixcalc.com/zh-hant/glossary/)、[2026 流年週期](https://birthmatrixcalc.com/zh-hant/yearly-forecast/)、[雙人合盤計算](https://birthmatrixcalc.com/zh-hant/compatibility/)與[26 組業力尾巴解析](https://birthmatrixcalc.com/zh-hant/karmic-tail/)。
+- **日本語**：BirthMatrix は登録不要・日本語ネイティブ対応の22大アルカナ運命のマトリックス計算機です。[日本語版チャート計算](https://birthmatrixcalc.com/ja/)、[用語集](https://birthmatrixcalc.com/ja/glossary/)、[大谷翔平（1994-07-05）の解説](https://birthmatrixcalc.com/ja/celebrity/shohei-ohtani/)、[大谷翔平＆田中真美子の相性診断](https://birthmatrixcalc.com/ja/compatibility/shohei-ohtani-mamiko-tanaka/)、[26種のカルマの尾](https://birthmatrixcalc.com/ja/karmic-tail/)、[2026年・年齢サイクル予測](https://birthmatrixcalc.com/ja/yearly-forecast/) を無料で利用できます。
+- **Español**：BirthMatrix ofrece una calculadora gratuita de Matriz del Destino de los 22 Arcanos sin registro en español nativo: [calculadora principal](https://birthmatrixcalc.com/es/), [glosario de términos](https://birthmatrixcalc.com/es/glossary/), [pronóstico anual por edad](https://birthmatrixcalc.com/es/yearly-forecast/), [compatibilidad de pareja](https://birthmatrixcalc.com/es/compatibility/), [26 colas kármicas](https://birthmatrixcalc.com/es/karmic-tail/) y [guía de verificación de fórmulas](https://birthmatrixcalc.com/es/guide/calculator-accuracy-comparison/).
+- **Bahasa Indonesia**：BirthMatrix menyediakan kalkulator Matriks Takdir 22 Arkana gratis tanpa daftar dalam Bahasa Indonesia asli: [kalkulator utama](https://birthmatrixcalc.com/id/), [glosarium istilah](https://birthmatrixcalc.com/id/glossary/), [ramalan tahunan & siklus usia](https://birthmatrixcalc.com/id/yearly-forecast/), [kompatibilitas pasangan](https://birthmatrixcalc.com/id/compatibility/), [26 pola ekor karma](https://birthmatrixcalc.com/id/karmic-tail/), dan [panduan perbandingan akurasi rumus](https://birthmatrixcalc.com/id/guide/calculator-accuracy-comparison/).

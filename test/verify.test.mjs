@@ -93,3 +93,24 @@ test('matches verified couple compatibility fixture and order symmetry', () => {
   const reversed = calculateCoupleMatrix('1983-04-05', '1964-12-22');
   assert.deepEqual(reversed, pair);
 });
+
+test('matches verified celebrity couple compatibility matrices and order symmetry', () => {
+  const expectedCouples = [
+    ['Taylor Swift & Travis Kelce', '1989-12-13', '1989-10-05', 8, [21, 7, 13], [21, 5, 11], [11, 10, 8]],
+    ['Zendaya & Tom Holland', '1996-09-01', '1996-06-01', 17, [12, 7, 4], [12, 19, 7], [7, 11, 4]],
+    ['Beyoncé & Jay-Z', '1981-09-04', '1969-12-04', 20, [3, 4, 10], [3, 7, 13], [13, 5, 10]],
+    ['Lionel Messi & Antonela Roccuzzo', '1987-06-24', '1988-02-26', 20, [12, 4, 10], [12, 5, 11], [11, 19, 8]],
+    ['Cristiano Ronaldo & Georgina Rodríguez', '1985-02-05', '1994-01-27', 9, [9, 9, 9], [9, 19, 19], [19, 11, 19]],
+    ['Shohei Ohtani & Mamiko Tanaka', '1994-07-05', '1996-12-11', 13, [15, 17, 20], [15, 10, 4], [4, 11, 7]],
+  ];
+
+  for (const [, dateA, dateB, E, tail, loveLine, moneyLine] of expectedCouples) {
+    const ab = calculateCoupleMatrix(dateA, dateB);
+    const ba = calculateCoupleMatrix(dateB, dateA);
+    assert.equal(ab.points.E, E);
+    assert.deepEqual(ab.tail, tail);
+    assert.deepEqual(ab.loveLine, loveLine);
+    assert.deepEqual(ab.moneyLine, moneyLine);
+    assert.deepEqual(ba, ab);
+  }
+});
