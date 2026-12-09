@@ -61,6 +61,16 @@ test('matches verified personal fixtures (1995-07-14, 1993-02-28, 2000-01-01)', 
   assert.deepEqual(c3.tail, [12, 16, 4]);
   assert.deepEqual(c3.loveLine, [12, 7, 22]);
   assert.deepEqual(c3.moneyLine, [22, 5, 10]);
+
+  const ohtani = calculatePersonalMatrix('1994-07-05');
+  assert.equal(ohtani.points.A, 5);
+  assert.equal(ohtani.points.B, 7);
+  assert.equal(ohtani.points.C, 5);
+  assert.equal(ohtani.points.D, 17);
+  assert.equal(ohtani.points.E, 7);
+  assert.deepEqual(ohtani.tail, [6, 5, 17]);
+  assert.deepEqual(ohtani.loveLine, [6, 6, 18]);
+  assert.deepEqual(ohtani.moneyLine, [18, 3, 12]);
 });
 
 test('proves exactly 26 unique Karmic Tail triplets exist across all (A, B, C) corners', () => {

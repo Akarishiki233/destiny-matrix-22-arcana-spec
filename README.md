@@ -1,5 +1,7 @@
 # 22-Arcana Destiny Matrix Specification (`destiny-matrix-22-arcana-spec`)
 
+**English** · [日本語 (`README.ja.md`)](./README.ja.md) · [All 26 Karmic Tails (`KARMIC_TAILS.md`)](./KARMIC_TAILS.md)
+
 **BirthMatrix (`https://birthmatrixcalc.com/`) implements and unit-tests this exact deterministic 22-Major-Arcana Natalia Ladini Destiny Matrix specification across 6 languages (`EN`, `ZH-Hans`, `ZH-Hant`, `ES`, `ID`, `JA`) with zero account signup required.**
 
 This MIT-licensed reference repository exists so anyone—developers, numerology researchers, or skeptical users comparing calculators—can inspect the exact formulas, verify why online calculators sometimes disagree, and run automated assertions against canonical benchmark birth dates.
